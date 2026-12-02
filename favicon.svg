@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <radialGradient id="luna-bg" cx="38%" cy="32%" r="72%">
+      <stop offset="0%" stop-color="#f2d5ae"/>
+      <stop offset="55%" stop-color="#e4bd91"/>
+      <stop offset="100%" stop-color="#b88d60"/>
+    </radialGradient>
+  </defs>
+  <!-- Circular moonlit disc matching Luna's World brand badge -->
+  <circle cx="32" cy="32" r="29" fill="url(#luna-bg)" stroke="#45372e" stroke-width="2.5"/>
+  <!-- Crisp geometric crescent moon (looks sharp at 16px & 32px on light or dark tabs) -->
+  <path d="M35.5 16.5C26.2 17.6 19.5 25.6 20.3 35.1C21.1 44.6 29.4 51.3 38.9 50.2C42.2 49.8 45.1 48.4 47.4 46.3C41.8 47.2 36.1 44.1 33.8 38.7C31.4 33.1 33.2 26.5 38.1 22.9C40.1 21.4 42.5 20.5 45 20.3C42.2 17.7 38.9 16.1 35.5 16.5Z" fill="#352922"/>
+  <!-- Tiny 4-point star glint -->
+  <path d="M44.5 24.5L46 28.5L50 30L46 31.5L44.5 35.5L43 31.5L39 30L43 28.5Z" fill="#fff9ef"/>
+</svg>
